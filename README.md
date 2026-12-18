@@ -46,7 +46,7 @@ Formado em **Desenvolvimento de Sistemas**, atuo com suporte e infraestrutura de
 
 * **[API de Controle de Estoque](https://github.com/nunesflavio/api-estoque):** API REST modular construída com Python, FastAPI, SQLModel, PostgreSQL, Poetry e Docker.
 * **[Painel de Triagem de Comprovantes de Ponto](https://github.com/nunesflavio/painel-triagem-ponto):** Aplicação web (HTML, Tailwind CSS, JS e Firebase) apoiada por análises em Python/Pandas para auditoria de registros.
-* **[Agente de IA Meteorológico](https://github.com/nunesflavio/agente-ia-meteorologico):** Consulta inteligente ao clima via OpenWeatherMap com Python, Agno e Streamlit.
+* **[Análise de dados com API](https://github.com/nunesflavio/api-dash-interativo):** Aplicação simples composta por uma API REST em Flask e um painel supervisório para monitorar leituras de motores em tempo real.
 
 <br>
 
